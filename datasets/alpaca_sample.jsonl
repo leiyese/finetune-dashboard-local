@@ -1,0 +1,2 @@
+{"instruction":"Summarize the benefits of low-rank adaptation.","input":"","output":"LoRA reduces trainable parameters, memory footprint, and iteration cost while preserving strong downstream adaptation quality."}
+{"instruction":"List two macOS-specific advantages of local fine-tuning.","input":"","output":"Fast local iteration without cloud latency and direct access to Apple Silicon unified memory for compact workflows."}

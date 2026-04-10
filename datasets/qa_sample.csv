@@ -1,0 +1,3 @@
+question,answer
+"What does the stop button do?","It sends SIGTERM to the training subprocess so the dashboard stays alive while training stops gracefully."
+"Why store metrics in SQLite?","You can restart the app and still replay historical curves and logs."
